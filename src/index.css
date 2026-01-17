@@ -1,88 +1,139 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
-  font-family: Arial, Helvetica, sans-serif;
-  background: #f4f6f8;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #e0e7ff, #f8fafc);
   margin: 0;
   padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
+/* Card */
 .container {
-  width: 400px;
-  margin: 50px auto;
-  background: white;
-  padding: 20px;
-  border-radius: 8px;
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 420px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
 }
 
+/* Title */
 h1 {
   text-align: center;
-  margin-bottom: 20px;
+  margin-bottom: 25px;
+  color: #1f2933;
 }
 
+/* Form */
 form {
   display: flex;
   gap: 10px;
+  margin-bottom: 15px;
 }
 
 input {
   flex: 1;
-  padding: 8px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
 }
 
+input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+/* Buttons */
 button {
-  padding: 8px 10px;
+  padding: 10px 14px;
   border: none;
   cursor: pointer;
-  border-radius: 4px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: 0.2s ease;
 }
 
 button:hover {
-  opacity: 0.8;
+  transform: scale(1.03);
 }
 
+/* Add button */
+form button {
+  background: #6366f1;
+  color: white;
+}
+
+/* Filters */
 .filters {
   margin: 15px 0;
   display: flex;
   justify-content: space-between;
-}
-
-ul {
-  list-style: none;
-  padding: 0;
-}
-
-li {
-  background: #f1f1f1;
-  padding: 8px;
-  margin-bottom: 8px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-radius: 4px;
-}
-
-li button {
-  margin-left: 5px;
-}
-button {
-  background: #4f46e5;
-  color: white;
+  gap: 5px;
 }
 
 .filters button {
-  background: #e5e7eb;
-  color: black;
+  flex: 1;
+  background: #f3f4f6;
+  color: #1f2933;
 }
 
 .filters button:hover {
-  background: #c7d2fe;
+  background: #e0e7ff;
 }
 
+/* Task counter */
+p {
+  text-align: center;
+  font-size: 14px;
+  color: #374151;
+  margin-bottom: 10px;
+}
+
+/* List */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Task item */
+li {
+  background: #f9fafb;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+/* Task text */
+li span {
+  flex: 1;
+}
+
+/* Task buttons */
 li button {
-  background: #ef4444;
+  margin-left: 6px;
+  padding: 6px 10px;
+  font-size: 13px;
+}
+
+/* Done */
+li button:first-of-type {
+  background: #22c55e;
   color: white;
 }
 
-li button:first-of-type {
-  background: #22c55e;
+/* Delete */
+li button:last-of-type {
+  background: #ef4444;
+  color: white;
 }
